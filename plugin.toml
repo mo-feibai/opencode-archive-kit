@@ -1,0 +1,16 @@
+id = "archive-kit"
+name = "Archive Kit"
+version = "1.0.0"
+contract = "1.22"
+description = "Archive sessions from the sidebar row menu, browse archived sessions in a panel, and auto-delete archived sessions after a set number of days"
+entry = "init.js"
+capabilities = ["server-write"]
+
+[[stores]]
+name = "autoDeleteEnabled"
+
+[[stores]]
+name = "autoDeleteDays"
+
+[[stores]]
+name = "lastSweepAt"
